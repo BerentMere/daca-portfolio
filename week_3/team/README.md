@@ -10,9 +10,9 @@
   
 
 ## Failid
-- `Kliendid_ostud.png` -- minu SQL päringud
-- `Kliendid_ostud_linnad.png` -- minu SQL päringud
-- `kliendid_registreerimine.png` -- minu SQL päringud
+- `week3_kliendid_ostud.png` -- minu SQL päringud
+- `week3_liendid_ostud_linnad.png` -- minu SQL päringud
+- `week3_kliendid_registreerimine.png` -- minu SQL päringud
 
 
 ## Meeskonna töö
