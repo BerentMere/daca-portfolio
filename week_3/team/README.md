@@ -3,15 +3,17 @@
 ## Mida ma tegin
 - Uurisin products tabelit SQL päringutega
 - Tegin kahe tabeli vahel left joine.
-- Leidsin duplikaatseid ridu.
+- Uurisin ostudeta kliente.
   
 ## Peamiselt õppisin
-- [Saab põhjalikumalt leida, et leida põhjust, miks võib mingi asi olla NULL. Samuti üleliigsete ridade leidmine ja kirjapildi ühtlustamine]
+- [Õppisin peamiselt left joini]
   
 
 ## Failid
-- `week2_products.sql` -- minu SQL päringud
-- `week2_customers_cleaning, week2_cross_validation.sql, week2_sales_cleaning` -Meeskonnatöö.
+- `Kliendid_ostud.png` -- minu SQL päringud
+- `Kliendid_ostud_linnad.png` -- minu SQL päringud
+- `kliendid_registreerimine.png` -- minu SQL päringud
+
 
 ## Meeskonna töö
 - [https://docs.google.com/presentation/d/1_Ft9nK9J098MdFqELLU8sawzKJsgkvK8X-9ry-ssxhU/edit]
