@@ -32,7 +32,7 @@
 - Enne numbrite näitamist tuleb kontrollida, mis perioodi need hõlmavad ja kas andmed on korras.
 
 ## Failid
-- `individual/urbanstyle_week5_dashboard_berent.pbix` -- minu Power BI dashboard (lehed "Lk 1" ja "Investor"). Lehel "Lk 1" on müügikoha filtris valitud Online, kogu müügi nägemiseks eemalda valik.
+- `individual/urbanstyle_week5_dashboard_berent.pbix` -- minu Power BI dashboard (lehed "Lk 1" ja "Investor").
 - `individual/week5_investor_dashboard.png` -- investori lehe ekraanipilt
 - `individual/week5_dashboard_lk1.png` -- esimese lehe ekraanipilt (ilma filtrita)
 - `individual/week5_investor_queries.sql` -- minu SQL päringud
