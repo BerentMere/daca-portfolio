@@ -5,6 +5,7 @@
 - Lisasin oma nädal 5 Power BI failile uue lehe **Pärnu**. Lehe filter on Müügikoht = Pärnu.
 - Lehel on juhtide kokkuvõte, 4 KPI-d (käive, tellimused, keskmine ost, kliendid), kuukäibe trend 2024, kvartalite võrdlus 2023 vs 2024 ja TOP 5 toodet.
 - Kuukäibe graafikul on kaks annotatsiooni (hooaja tipp ja madalseis) ning viitejoon aasta keskmise kuukäibega (11 609 €).
+- Power BI Service'isse avaldada (live URL) ei õnnestunud, sest Power BI teenusesse sisselogimine ei õnnestunud. Seepärast on dashboard siin pildi ja PDF-ina, nagu juhend lubab.
 
 ![Pärnu dashboard](individual/week6_parnu_dashboard_screenshot.png)
 
@@ -21,6 +22,7 @@ Juhtide kokkuvõte (5 järeldust): [week6_executive_summary.md](individual/week6
 ## Failid
 - `individual/urbanstyle_week6_dashboard_berent.pbix` -- Power BI fail (nädal 5 fail + uus leht „Pärnu“)
 - `individual/week6_parnu_dashboard_screenshot.png` -- Pärnu lehe pilt
+- `individual/urbanstyle_week6_dashboard_berent.pdf` -- kogu aruanne PDF-ina (Pärnu on 3. lehekülg)
 - `individual/week6_parnu_narrative.md` -- andmelugu
 - `individual/week6_executive_summary.md` -- juhtide kokkuvõte
 
