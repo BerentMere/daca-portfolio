@@ -1,0 +1,3 @@
+# Pärnu kaupluse andmelugu (2024)
+
+UrbanStyle'i Pärnu kauplus asub suvekuurordis, seega eeldasime, et suvi toob suurema osa aasta käibest. Andmed näitavad teist pilti: juuni–august tõi 2024. aastal 29% käibest, aga hooaeg kestis oktoobrini ja juuli–oktoober tõi kokku 44% (tipp oli august, 17 102 €). Talv on nõrk: jaanuaris oli käive 5 647 €, alla poole keskmisest kuust, ja I kvartal langes 2023. aastaga võrreldes 15%, samal ajal kui III kvartal kasvas 16%. Soovitame Pärnule talvestrateegiat (kampaaniad ja üritused jaanuaris–veebruaris) ning sügishooaja pikendamist, sest praegu suvi talve ei kompenseeri.
